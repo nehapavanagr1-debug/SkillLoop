@@ -1,0 +1,754 @@
+{
+  "creditsPerLesson": 30,
+  "projectCost": 60,
+  "skills": [
+    {
+      "id": "web-design",
+      "name": "Web Design",
+      "colour": "blue",
+      "tagline": "Turn an idea into a page people can visit.",
+      "description": "Learn HTML and a simple, readable layout, then publish your first one-page site for a club, class or cause.",
+      "outcome": "A live one-page website you published yourself.",
+      "lessons": [
+        {
+          "id": "web-design-1",
+          "skillId": "web-design",
+          "position": 1,
+          "title": "Build the page skeleton with HTML",
+          "minutes": 15,
+          "summary": "Use headings, paragraphs and sections so a page makes sense even before you add colour.",
+          "goals": [
+            "Name the main parts of a web page.",
+            "Write clean HTML with headings, paragraphs and lists.",
+            "Check that a page makes sense with no styling at all."
+          ],
+          "example": {
+            "title": "A club page, built from blocks",
+            "intro": "Every page is a stack of blocks. HTML gives each block a meaning. Here is the skeleton of a one-page site for a debate club.",
+            "points": [
+              "header holds the name and a short line about what the club does.",
+              "main holds the sections: what we do, when we meet, how to join.",
+              "h1 is the page title. Use h2 for each section name, and use only one h1 per page.",
+              "footer holds the last updated date and a contact link."
+            ],
+            "code": "<header>\n  <h1>Riverside Debate Club</h1>\n  <p>We help students speak clearly and listen well.</p>\n</header>\n<main>\n  <section>\n    <h2>What we do</h2>\n    <p>We meet every Thursday to practise debates on real topics.</p>\n  </section>\n  <section>\n    <h2>How to join</h2>\n    <ul>\n      <li>Come to one meeting as a guest.</li>\n      <li>Bring a topic you care about.</li>\n    </ul>\n  </section>\n</main>"
+          },
+          "mistake": {
+            "title": "Using headings for size, not structure",
+            "wrong": "Every section title uses h3, because h3 looks smaller.",
+            "right": "Every section title uses h2, and CSS makes it the size you want.",
+            "why": "Search engines and screen readers read the heading order to understand the page. A page that jumps from h1 to h3 looks fine but breaks that outline. Pick the level by meaning, then style it."
+          },
+          "practice": {
+            "title": "Write your own page skeleton",
+            "steps": [
+              "Pick a real page you want: a club, a class event, or a skill you can teach.",
+              "Open a free online editor or a plain text file saved as index.html.",
+              "Write one header, one main with two sections, and one footer.",
+              "Do not add colour yet. Read it from top to bottom. Does it make sense? If yes, you are done."
+            ],
+            "tip": "Save the file with the name index.html. Web hosts look for that name first."
+          },
+          "quiz": [
+            {
+              "question": "Which element is the main title of a page?",
+              "options": ["section", "h1", "header", "p"],
+              "answer": 1,
+              "explain": "Use one h1 per page for the main title. header is a container; the title goes inside it."
+            },
+            {
+              "question": "You want to list three reasons to join a club. Which element fits best?",
+              "options": ["<p>...</p>", "<ul>...</ul>", "<h2>...</h2>", "<footer>...</footer>"],
+              "answer": 1,
+              "explain": "An unordered list (ul) is made for a set of items. Each item sits in its own li."
+            },
+            {
+              "question": "Why should heading levels follow the page outline?",
+              "options": [
+                "Larger headings make a page load faster.",
+                "Screen readers and search engines use them to understand the page.",
+                "A page will not open without them.",
+                "Browsers only show h1."
+              ],
+              "answer": 1,
+              "explain": "Headings describe the structure. Assistive tools and search engines read that structure, so use h1, then h2, in order."
+            }
+          ]
+        },
+        {
+          "id": "web-design-2",
+          "skillId": "web-design",
+          "position": 2,
+          "title": "Make a page easy to read",
+          "minutes": 15,
+          "summary": "Use spacing, type and contrast to guide the eye to what matters first.",
+          "goals": [
+            "Choose one clear message for the top of the page.",
+            "Set readable text sizes, line spacing and line length.",
+            "Use contrast so the main button stands out."
+          ],
+          "example": {
+            "title": "One screen, one first step",
+            "intro": "A visitor gives a new page about three seconds. A strong layout tells them three things fast: what this is, who it is for, and what to do next.",
+            "points": [
+              "Start with a clear heading and one short sentence. Cut the rest.",
+              "Body text at 16 to 18 pixels with generous line spacing reads well on a phone.",
+              "Keep lines short: about 40 to 60 characters wide on a phone.",
+              "Make one main button stand out. Give every other link a quieter style.",
+              "Use high contrast: dark text on a light background, or white text on a dark one."
+            ],
+            "code": ".hero { padding: 32px 20px; max-width: 640px; }\n.hero h1 { font-size: 40px; line-height: 1.05; margin: 0 0 12px; }\n.hero p { font-size: 18px; line-height: 1.5; margin: 0 0 20px; }\n.cta {\n  background: #0e0e10;\n  color: #ffffff;\n  padding: 14px 22px;\n  border-radius: 999px;\n  text-decoration: none;\n}"
+          },
+          "mistake": {
+            "title": "Making everything big and bold",
+            "wrong": "Five colours, three fonts and every line in bold, so nothing stands out.",
+            "right": "One heading size, one body size, one accent colour. Use bold only for the first step.",
+            "why": "When everything shouts, nothing is heard. Contrast works when it is rare. Give the main button the strongest colour and keep the rest calm."
+          },
+          "practice": {
+            "title": "Make a crowded page readable",
+            "steps": [
+              "Take the page you made in the last lesson.",
+              "Add only three style choices: a readable font size, space between sections, and one dark button.",
+              "Open it on a phone, or make the window about 375 pixels wide. Can you still read it without zooming?",
+              "Ask a friend to say what the page is about in one sentence."
+            ],
+            "tip": "If a friend cannot tell what the page is about in five seconds, cut text from the top. Do not add more colour."
+          },
+          "quiz": [
+            {
+              "question": "What should a visitor understand from the first screen?",
+              "options": [
+                "Every detail of your project.",
+                "What the page is, who it is for, and the next step.",
+                "The history of the internet.",
+                "Your favourite colour."
+              ],
+              "answer": 1,
+              "explain": "The first screen answers three questions fast. Details can come further down the page."
+            },
+            {
+              "question": "You have one main action, such as 'Join the club'. How should its button look?",
+              "options": [
+                "The same style as every other link.",
+                "The strongest colour on the page, with a clear label.",
+                "Very small and grey.",
+                "Hidden in the footer."
+              ],
+              "answer": 1,
+              "explain": "One strong accent colour tells the eye where to go. Other links stay quiet."
+            },
+            {
+              "question": "Which text setup is easiest to read on a phone?",
+              "options": [
+                "Light grey text on a white background.",
+                "Dark text on a light background, at about 16 to 18 pixels.",
+                "White text on a yellow background.",
+                "Text at 9 pixels to fit more words."
+              ],
+              "answer": 1,
+              "explain": "Dark text on a light background gives strong contrast. 16 to 18 pixels stays readable without zooming."
+            }
+          ]
+        },
+        {
+          "id": "web-design-3",
+          "skillId": "web-design",
+          "position": 3,
+          "title": "Put your page online",
+          "minutes": 10,
+          "summary": "Publish a one-page site for free, test it on a phone, and share the link.",
+          "goals": [
+            "Prepare the folder that web hosts expect.",
+            "Publish with a free static host.",
+            "Test the live link before you share it."
+          ],
+          "example": {
+            "title": "From folder to link in 10 minutes",
+            "intro": "Static hosts serve your files exactly as you wrote them. A one-page site needs no server code. Common free options: GitHub Pages, Netlify Drop and Cloudflare Pages.",
+            "points": [
+              "Your folder needs one file called index.html. Put images in a folder named images.",
+              "Netlify Drop: open app.netlify.com/drop and drag your folder into the page. You get a link in seconds.",
+              "GitHub Pages: put index.html in a repository, then open Settings, then Pages, and choose the main branch.",
+              "Always open the link on a phone before you share it. Tap the button yourself."
+            ],
+            "code": "your-project/\n  index.html\n  images/\n    club-photo.jpg"
+          },
+          "mistake": {
+            "title": "Sharing the file, not the link",
+            "wrong": "Sending index.html to friends, or a path that starts with C:\\Users\\...",
+            "right": "Sharing the https link from your host, after you test it in a private window.",
+            "why": "A file on your laptop only exists on your laptop. A published link works for anyone. A private window shows you what a new visitor sees."
+          },
+          "practice": {
+            "title": "Publish and test",
+            "steps": [
+              "Rename your page file to index.html and put it in its own folder.",
+              "Drag the folder to app.netlify.com/drop, or use GitHub Pages.",
+              "Open the link on a phone. Check the heading, the text and the button.",
+              "Send the link to one person and ask if anything was confusing."
+            ],
+            "tip": "Published a mistake? Fix the file and drag it again. Static sites update in seconds."
+          },
+          "quiz": [
+            {
+              "question": "Which file name do most static hosts look for first?",
+              "options": ["home.html", "index.html", "main.txt", "page.html"],
+              "answer": 1,
+              "explain": "index.html is the default file a host shows when someone opens your link."
+            },
+            {
+              "question": "What is a fast, free way to put a one-page site online?",
+              "options": [
+                "Buy a server and install a database.",
+                "Drag your folder to a static host like Netlify Drop.",
+                "Print the page and scan it.",
+                "Keep your laptop switched on and share the folder."
+              ],
+              "answer": 1,
+              "explain": "Static hosts take your files and give you a public https link. No server setup is needed."
+            },
+            {
+              "question": "How do you check that your live link works for other people?",
+              "options": [
+                "It opens on your own laptop.",
+                "You open it in a private window and on a phone.",
+                "The file name is index.html.",
+                "You saved the folder on your desktop."
+              ],
+              "answer": 1,
+              "explain": "A private window has no saved sign-ins or cache from your tests. A phone shows the real visitor experience."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graphic-design",
+      "name": "Graphic Design",
+      "colour": "amber",
+      "tagline": "Make one message impossible to miss.",
+      "description": "Pick a clear message, choose colour and type that work, and finish a poster people can read in two seconds.",
+      "outcome": "A print and social poster with one clear call to action.",
+      "lessons": [
+        {
+          "id": "graphic-design-1",
+          "skillId": "graphic-design",
+          "position": 1,
+          "title": "Design one clear message",
+          "minutes": 15,
+          "summary": "Decide the one thing a poster must say, then remove what weakens it.",
+          "goals": [
+            "Pick one message and one audience.",
+            "Build a clear order of attention.",
+            "Run the thumbnail test and the five-second test."
+          ],
+          "example": {
+            "title": "A poster with one job",
+            "intro": "Your club needs members. A poster in the hallway has one job: make the right student stop and take a photo of the QR code. Every choice should help that one job.",
+            "points": [
+              "Headline: the one benefit. 'Learn to debate. Thursdays.'",
+              "Second line: who it is for and when.",
+              "One image or shape: it supports the message, not just decoration.",
+              "One action: a QR code or short link, large enough to scan.",
+              "Delete every word that does not help someone decide."
+            ],
+            "code": "LEARN TO SPEAK UP\nThursdays, 15:30, Room 12\n[QR code] Scan to join the club"
+          },
+          "mistake": {
+            "title": "Putting everything on the poster",
+            "wrong": "Six events, three logos, two phone numbers and a paragraph of text all on one page.",
+            "right": "One headline, one date, one action. Move the rest to a website or a leaflet.",
+            "why": "People read hallway posters from two metres away, for about two seconds. Each extra message halves the chance that anyone reads the main one."
+          },
+          "practice": {
+            "title": "Sketch three thumbnails",
+            "steps": [
+              "Write your message in one sentence. Cut it to seven words or fewer.",
+              "Draw three small boxes on paper, about 5 cm wide. Sketch a different layout in each: big type, big photo, big shape.",
+              "Hold them at arm's length. Which one do you understand first?",
+              "Pick one and list every element you will keep. Aim for four or fewer."
+            ],
+            "tip": "If a sketch only works at full size, it will fail on a phone screen. Design small first."
+          },
+          "quiz": [
+            {
+              "question": "A hallway poster is seen for about two seconds from two metres away. How many main messages should it carry?",
+              "options": ["As many as fit", "One", "Five", "Zero, just a logo"],
+              "answer": 1,
+              "explain": "One message has a chance to land. Five messages compete and the viewer remembers none."
+            },
+            {
+              "question": "Which line works best as a poster headline?",
+              "options": [
+                "Riverside Debate Club is a club that meets on Thursdays in Room 12 and welcomes new members.",
+                "Learn to speak up. Thursdays.",
+                "Welcome to our page. We have many fun activities for students of all ages.",
+                "Debate club information."
+              ],
+              "answer": 1,
+              "explain": "It gives a benefit and a time in five words. The other lines are long or vague."
+            },
+            {
+              "question": "What is the thumbnail test for?",
+              "options": [
+                "Checking whether the design still reads when it is small.",
+                "Counting the words.",
+                "Choosing a printer.",
+                "Finding spelling mistakes."
+              ],
+              "answer": 0,
+              "explain": "A design that survives at thumbnail size also works across a hallway or on a phone."
+            }
+          ]
+        },
+        {
+          "id": "graphic-design-2",
+          "skillId": "graphic-design",
+          "position": 2,
+          "title": "Colour and type that work together",
+          "minutes": 15,
+          "summary": "Pick two fonts and a small colour palette that stays readable everywhere.",
+          "goals": [
+            "Balance colour with the 60-30-10 rule.",
+            "Limit yourself to two font families.",
+            "Check contrast for text."
+          ],
+          "example": {
+            "title": "Two fonts, three colours",
+            "intro": "Good design feels calm. That calm comes from limits: two fonts, three colours, and contrast you can measure.",
+            "points": [
+              "Fonts: pick one bold display font for headings and one simple body font. If unsure, use one family in two weights.",
+              "Colours: one dominant background (60%), one second colour for large shapes (30%), one accent for actions (10%).",
+              "Text contrast: aim for a contrast ratio of at least 4.5 to 1 for body text.",
+              "Screenshot the design and turn it to greyscale. Is everything still readable?",
+              "Use colour for meaning, not decoration. One accent colour on the button."
+            ],
+            "code": "Background  #EEF0F3  (60%)\nSupport     #FFB300  (30%)\nAccent      #0E0E10  (10%, buttons and headline)\nHeadings    One bold family\nBody text   One clean family"
+          },
+          "mistake": {
+            "title": "Pairing two fancy fonts and five colours",
+            "wrong": "A script headline, a different display font for subheads, plus neon green, pink, orange, purple and blue.",
+            "right": "One bold heading font, one clean body font, and one accent colour for the action.",
+            "why": "Each new font and colour adds noise. Decorative scripts are also hard to read at small sizes, especially on a phone."
+          },
+          "practice": {
+            "title": "Build your palette",
+            "steps": [
+              "Choose one background colour, one text colour and one accent colour. Write down their codes, such as #EEF0F3, #0E0E10 and #FFB300.",
+              "Check the text colour on the background with a free contrast checker online. Aim for 4.5:1 or more.",
+              "Pick two fonts: one for headings, one for body text.",
+              "Make a small test with one heading, two lines of text and one button. Turn it to greyscale. Can you still find the button?"
+            ],
+            "tip": "Readable colours look better to everyone, not only to people with low vision."
+          },
+          "quiz": [
+            {
+              "question": "How many font families should a small poster or page usually use?",
+              "options": ["Five or more", "Two", "Seven", "One per paragraph"],
+              "answer": 1,
+              "explain": "One heading family and one body family is enough. More fonts compete for attention."
+            },
+            {
+              "question": "What does the 60-30-10 rule describe?",
+              "options": [
+                "Font sizes in a heading.",
+                "A balanced share of a dominant colour, a support colour and an accent.",
+                "The time it takes to design a poster.",
+                "The number of pages a site needs."
+              ],
+              "answer": 1,
+              "explain": "Use the dominant colour most, the support colour less, and the accent only for actions and highlights."
+            },
+            {
+              "question": "Your body text is light grey on white and hard to read. What is the best fix?",
+              "options": [
+                "Make the text bigger only.",
+                "Use a darker text colour so contrast reaches at least 4.5 to 1.",
+                "Add a drop shadow.",
+                "Use yellow text."
+              ],
+              "answer": 1,
+              "explain": "Contrast is the main cause. A darker text colour fixes it for every reader."
+            }
+          ]
+        },
+        {
+          "id": "graphic-design-3",
+          "skillId": "graphic-design",
+          "position": 3,
+          "title": "Make a poster people can read",
+          "minutes": 15,
+          "summary": "Use alignment, spacing and the right export size so your design works in print and on a phone.",
+          "goals": [
+            "Align every element to a simple grid.",
+            "Give text room to breathe.",
+            "Export the right file sizes for print and social media."
+          ],
+          "example": {
+            "title": "Grid, space, export",
+            "intro": "A readable poster is not a lucky accident. Set a grid, tuck elements into it, add space, then export the right file for each place you share it.",
+            "points": [
+              "Use a three-column grid. Keep text and images inside the columns and keep spacing consistent: 8, 16 or 24 pixels.",
+              "Leave a margin around the edges and space between blocks. White space is what makes text easy to scan.",
+              "Line up the left edge of the headline, the paragraph and the button. One strong alignment beats many.",
+              "Export sizes: A4 at 300 dpi for print; 1080 by 1080 pixels for social media posts; 1200 by 630 pixels for a link preview.",
+              "Check the file size. Large photos can make a poster heavy; compress them before sharing."
+            ],
+            "code": "A4 print           210 x 297 mm, 300 dpi\nSocial square      1080 x 1080 px\nLink preview       1200 x 630 px"
+          },
+          "mistake": {
+            "title": "Centering everything and touching the edges",
+            "wrong": "Headings, paragraphs and the QR code sit at different heights, text touches the edge, and the export is a blurry phone photo.",
+            "right": "One grid, one left edge, clear margins of at least 5% of the poster width, and an export at the exact size needed.",
+            "why": "Misaligned elements feel messy even when the viewer cannot say why. Text without margins is hard to read and gets cut off when printed or cropped on a phone."
+          },
+          "practice": {
+            "title": "Design one A4 poster",
+            "steps": [
+              "Open Canva, Figma or pen and paper. Set an A4 canvas.",
+              "Turn on rulers or guides. Leave a margin around all four edges.",
+              "Place your headline, one supporting line and the action on the same grid. Use the same spacing between blocks.",
+              "Export a PDF for print and a 1080 by 1080 PNG for social media.",
+              "View the PNG on a phone. Is the action readable without zooming?"
+            ],
+            "tip": "You only need one good poster to advertise a club. Repeat the same layout each week and change the text."
+          },
+          "quiz": [
+            {
+              "question": "Why should elements share one alignment and clear margins?",
+              "options": [
+                "It uses more ink.",
+                "It makes the design easier to scan, and it prints without cuts.",
+                "It makes the file larger.",
+                "It replaces the need for a message."
+              ],
+              "answer": 1,
+              "explain": "A shared alignment looks tidy. Margins stop text from being cut when printed or cropped."
+            },
+            {
+              "question": "Which export size fits an Instagram or WhatsApp square post?",
+              "options": ["1080 x 1080 pixels", "1200 x 630 pixels", "4000 x 6000 pixels", "100 x 100 pixels"],
+              "answer": 0,
+              "explain": "Square posts are 1080 by 1080 pixels. 1200 by 630 is a link preview."
+            },
+            {
+              "question": "Your poster text sits close to the edge and is cut off when printed. What is the fix?",
+              "options": ["Make the text bigger.", "Add a margin around the edges.", "Change the font.", "Export as a photo."],
+              "answer": 1,
+              "explain": "A margin keeps every element inside the safe area of the page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coding",
+      "name": "Basic Coding",
+      "colour": "green",
+      "tagline": "Give instructions a computer can follow.",
+      "description": "Learn variables, loops and functions, then build a small working tool in one HTML file.",
+      "outcome": "A small working tool you can share by link.",
+      "lessons": [
+        {
+          "id": "coding-1",
+          "skillId": "coding",
+          "position": 1,
+          "title": "Think in steps: variables and decisions",
+          "minutes": 15,
+          "summary": "Break a task into small steps, store information in variables, and let the program choose what to do.",
+          "goals": [
+            "Write plain-language steps before any code.",
+            "Store and change values in variables.",
+            "Use if and else to make a choice."
+          ],
+          "example": {
+            "title": "A club check-in, in plain steps",
+            "intro": "Computers do exactly what you tell them, in order. The skill is not typing fast. It is writing the steps clearly.",
+            "points": [
+              "A variable is a named box that holds a value: let points = 0;",
+              "An if statement asks a yes/no question. else handles the other case.",
+              "Write a plan in English first. Each line of the plan becomes one line of code."
+            ],
+            "code": "let points = 0;\nlet attended = true;\n\nif (attended) {\n  points = points + 10;\n  console.log(\"Welcome back! You have \" + points + \" points.\");\n} else {\n  console.log(\"See you at the next meeting.\");\n}"
+          },
+          "mistake": {
+            "title": "Writing the whole program before testing it",
+            "wrong": "Typing 100 lines, running them once, and facing 20 errors at the same time.",
+            "right": "Write five lines, run them, check the output. Then add five more.",
+            "why": "Small steps make errors easy to find. When one line fails, the fault is in the last change you made."
+          },
+          "practice": {
+            "title": "Plan a points checker",
+            "steps": [
+              "Write a plan in English for a club points counter with three rules: new member = 0 points, attends a meeting = +10 points, attends three meetings = a badge.",
+              "Turn each rule into one if statement.",
+              "Run your code after each step and print the result.",
+              "Test three cases: a new member, someone who attended once, and someone who attended three times."
+            ],
+            "tip": "If a step is hard to explain in one sentence, split it into two steps."
+          },
+          "quiz": [
+            {
+              "question": "What is a variable?",
+              "options": [
+                "A named place that stores a value.",
+                "A kind of web page.",
+                "A type of printer.",
+                "A message to the user."
+              ],
+              "answer": 0,
+              "explain": "A variable has a name and holds a value that can change while the program runs."
+            },
+            {
+              "question": "Which code runs when the condition in an if statement is false?",
+              "options": ["The if block", "The else block", "Both blocks", "Nothing ever"],
+              "answer": 1,
+              "explain": "else is the branch the program takes when the if condition is not true."
+            },
+            {
+              "question": "Why test your code after each small step?",
+              "options": [
+                "It looks nicer.",
+                "It makes errors easier to find.",
+                "It makes the computer faster.",
+                "You do not need to plan."
+              ],
+              "answer": 1,
+              "explain": "When a small step fails, you know exactly where to look."
+            }
+          ]
+        },
+        {
+          "id": "coding-2",
+          "skillId": "coding",
+          "position": 2,
+          "title": "Repeat work with loops and functions",
+          "minutes": 15,
+          "summary": "Use loops to do the same job many times and functions to name a job you can reuse.",
+          "goals": [
+            "Use a loop over a list.",
+            "Write a function that takes input and returns a value.",
+            "Reuse code instead of copying it."
+          ],
+          "example": {
+            "title": "One function, thirty students",
+            "intro": "If you copy the same code five times, a change means five edits. Loops repeat work. Functions name it.",
+            "points": [
+              "An array holds a list: let names = [\"Maya\", \"Arjun\", \"Zoya\"];",
+              "A for...of loop runs the same code for every item in the list.",
+              "A function packs steps under a name. Send values in, get a result out.",
+              "Call the function as many times as you need. Change it once and every call gets the fix."
+            ],
+            "code": "function badgeFor(meetings) {\n  if (meetings >= 3) {\n    return \"Gold badge\";\n  }\n  return \"Keep going\";\n}\n\nlet meetings = [1, 3, 2, 4];\nfor (let count of meetings) {\n  console.log(count + \" meetings: \" + badgeFor(count));\n}"
+          },
+          "mistake": {
+            "title": "Copying the same code again and again",
+            "wrong": "Twenty identical if blocks, one for each student.",
+            "right": "One badgeFor function, called inside one loop.",
+            "why": "Copied code is easy to get wrong: change one copy and forget another. A function gives the rule one home."
+          },
+          "practice": {
+            "title": "Badge day",
+            "steps": [
+              "Write a function that takes a number of meetings and returns a label.",
+              "Create an array with the meeting counts for four members.",
+              "Use a loop to print the label for each member.",
+              "Change the rule from three meetings to two. How many places do you edit? Aim for one."
+            ],
+            "tip": "Name functions with an action: badgeFor, countTotal, findNext."
+          },
+          "quiz": [
+            {
+              "question": "What does a loop do?",
+              "options": [
+                "Repeats a set of steps for each item.",
+                "Stores a password.",
+                "Makes a web page look nice.",
+                "Deletes your code."
+              ],
+              "answer": 0,
+              "explain": "A loop runs the same block of code again for every item in a list or range."
+            },
+            {
+              "question": "Why put a rule inside a function?",
+              "options": [
+                "To make the file bigger.",
+                "So you can reuse it and change it in one place.",
+                "Because loops cannot contain if statements.",
+                "So the code runs without being called."
+              ],
+              "answer": 1,
+              "explain": "A function gives a rule one home. Change it once and every call uses the new version."
+            },
+            {
+              "question": "What does this code print? let total = 0; for (let n of [2, 4, 6]) { total = total + n; } console.log(total);",
+              "options": ["12", "246", "6", "0"],
+              "answer": 0,
+              "explain": "The loop adds each number: 2 + 4 + 6 = 12."
+            }
+          ]
+        },
+        {
+          "id": "coding-3",
+          "skillId": "coding",
+          "position": 3,
+          "title": "Build a tiny useful tool",
+          "minutes": 20,
+          "summary": "Plan, build and test a small working tool that solves one real problem for your class or club.",
+          "goals": [
+            "Turn one real problem into a small tool.",
+            "Connect input, logic and output in one HTML file.",
+            "Test with a real user and publish it."
+          ],
+          "example": {
+            "title": "The focus block planner",
+            "intro": "A tool does not need an app store or a server. One HTML file with a few lines of JavaScript can save your class time every week. Here is a small example: a student enters how many minutes they have, and the tool plans focus blocks and breaks.",
+            "points": [
+              "Input: one field and one button. Keep it to one question.",
+              "Logic: read the value, check for bad input, and calculate the answer.",
+              "Output: show the result in plain words, in the same place every time.",
+              "Test four cases: 30, 60, 0 and an empty field."
+            ],
+            "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <title>Focus block planner</title>\n</head>\n<body>\n  <h1>Focus block planner</h1>\n  <label for=\"minutes\">Minutes of work</label>\n  <input id=\"minutes\" type=\"number\" value=\"30\" min=\"0\" />\n  <button id=\"plan\" type=\"button\">Plan my blocks</button>\n  <p id=\"out\"></p>\n  <script>\n    const button = document.getElementById(\"plan\");\n    const out = document.getElementById(\"out\");\n    button.addEventListener(\"click\", () => {\n      const minutes = Number(document.getElementById(\"minutes\").value);\n      if (!minutes || minutes <= 0) {\n        out.textContent = \"Enter the minutes you have.\";\n        return;\n      }\n      const blocks = Math.ceil(minutes / 25);\n      out.textContent = minutes + \" minutes = \" + blocks + \" focus block(s) of 25 minutes, plus a short break.\";\n    });\n  </script>\n</body>\n</html>"
+          },
+          "mistake": {
+            "title": "Starting with ten features",
+            "wrong": "Adding accounts, a database, dark mode and five pages before the calculator works for one input.",
+            "right": "Build the smallest version that helps one person. Test it. Then add one feature at a time.",
+            "why": "Small tools get finished and used. Big plans often stay unfinished. A working tool you share today teaches more than a perfect plan next month."
+          },
+          "practice": {
+            "title": "Ship a one-file tool",
+            "steps": [
+              "Ask three classmates what small task takes them too long. Pick one that fits one input and one output, such as a study timer, a points counter or an event countdown.",
+              "Write the plan in English: input, steps, output.",
+              "Build it in one HTML file with HTML, CSS and JavaScript.",
+              "Test four cases, including bad input like an empty field.",
+              "Open it on a phone and share the link with the classmate who had the problem. Ask what confused them."
+            ],
+            "tip": "The project guide in SkillLoop ends with launching your own tool. This lesson is the base for it."
+          },
+          "quiz": [
+            {
+              "question": "What is the smallest useful version of a tool?",
+              "options": [
+                "A version that solves one real problem for one person.",
+                "A version with every feature you can imagine.",
+                "A version with no users.",
+                "A version that needs a server."
+              ],
+              "answer": 0,
+              "explain": "Start with one problem, one input and one output. Add more only after it works."
+            },
+            {
+              "question": "In the planner example, what happens when the user enters 0 minutes?",
+              "options": [
+                "It shows a helpful message and stops.",
+                "It crashes the page.",
+                "It plans 0 blocks.",
+                "It deletes the input."
+              ],
+              "answer": 0,
+              "explain": "The check if (!minutes || minutes <= 0) catches zero and empty input and shows a message instead."
+            },
+            {
+              "question": "What should you do right after your tool works for one input?",
+              "options": [
+                "Test normal and bad inputs, then share it with a real user.",
+                "Add ten more features before anyone sees it.",
+                "Rewrite it in another language.",
+                "Wait until next year."
+              ],
+              "answer": 0,
+              "explain": "Real users find the confusing parts fast. Share early and improve from there."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "project": {
+    "title": "Launch a real project for your school or community",
+    "intro": "This guide turns your three skills into one real outcome: a page, a poster and a small tool that help your class, club or neighbourhood. Work through six steps. Each one takes about 30 to 45 minutes.",
+    "steps": [
+      {
+        "title": "Choose one small real problem",
+        "goal": "Pick a problem you can see and check with a real person.",
+        "actions": [
+          "Ask five people: what is one thing at school or in your area that is harder than it should be?",
+          "Pick one that fits a one-page site, one poster and a small tool.",
+          "Write the problem in one sentence, for example: 'New students cannot find our club meeting times.'"
+        ],
+        "tip": "Small beats clever. A meeting-times site that people use wins over a big idea that stays in a document."
+      },
+      {
+        "title": "Plan before you design",
+        "goal": "Decide the page sections, the poster message and the tool's job.",
+        "actions": [
+          "List 3 to 5 sections for the page: what we do, when we meet, how to join, contact.",
+          "Write the poster headline in seven words or fewer.",
+          "Describe the tool in one line: input, step, output."
+        ],
+        "tip": "Use the notes app on your phone. You need clarity, not a fancy document."
+      },
+      {
+        "title": "Design the message",
+        "goal": "Create a simple, readable visual style for everything you make.",
+        "actions": [
+          "Choose one background, one text colour and one accent colour. Check contrast at 4.5 to 1 or more.",
+          "Choose two fonts: one for headings and one for body text.",
+          "Sketch the page and the poster on paper in small thumbnails. Pick the clearest one."
+        ],
+        "tip": "Repeat this style everywhere: page, poster and slides. One look makes a small project feel professional."
+      },
+      {
+        "title": "Build the page and the tool",
+        "goal": "Turn the plan into working files.",
+        "actions": [
+          "Create index.html with a header, 3 to 5 sections and a footer.",
+          "Add clean CSS: readable text, generous spacing and one strong button.",
+          "Copy the one-file tool pattern from Basic Coding lesson 3 and change the input, logic and output for your problem."
+        ],
+        "tip": "Build the page first, then the tool. Test in the browser after every small change."
+      },
+      {
+        "title": "Publish and test",
+        "goal": "Get it online and check it on a real phone.",
+        "actions": [
+          "Publish the folder with a free static host, such as Netlify Drop, GitHub Pages or Cloudflare Pages.",
+          "Open the link on a phone. Check the text, the images, the button and the tool.",
+          "Try bad input in the tool: empty, zero and letters.",
+          "Ask one real user to do the main task while you watch. Fix the first thing that confuses them."
+        ],
+        "tip": "Done is better than perfect. A live link with one rough edge beats a perfect file on your laptop."
+      },
+      {
+        "title": "Share and measure",
+        "goal": "Get your project in front of the people it helps.",
+        "actions": [
+          "Print or post the poster with a QR code that opens your link.",
+          "Share the link in the class or club group with one sentence about the problem it solves.",
+          "Count the results: visits, people who used the tool, messages you got.",
+          "Write three lines: what worked, what confused people, what you would change next."
+        ],
+        "tip": "Numbers and feedback make your next project easier and give you something real to show."
+      }
+    ],
+    "ideas": [
+      {
+        "title": "Club activity hub",
+        "detail": "A one-page site for a school club: what you do, meeting times, how to join, plus a QR code poster for the hallway."
+      },
+      {
+        "title": "Study focus planner",
+        "detail": "A small tool that turns available homework minutes into focus blocks and breaks, with a matching poster for exam season."
+      },
+      {
+        "title": "Community clean-up map",
+        "detail": "A page that tells neighbours when and where clean-ups happen, a sign-up poster, and a small tool that counts collected bags."
+      }
+    ],
+    "starterCode": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n  <title>Your project name</title>\n  <style>\n    body { margin: 0; font-family: system-ui, Arial, sans-serif; color: #0e0e10; background: #eef0f3; line-height: 1.5; }\n    header, main, footer { max-width: 720px; margin: 0 auto; padding: 24px 20px; }\n    h1 { font-size: 40px; line-height: 1.05; margin: 0 0 12px; }\n    h2 { font-size: 24px; margin: 32px 0 8px; }\n    .cta { display: inline-block; background: #0e0e10; color: #fff; padding: 12px 20px; border-radius: 999px; text-decoration: none; font-weight: 700; }\n  </style>\n</head>\n<body>\n  <header>\n    <h1>Your project name</h1>\n    <p>One sentence about the problem you solve.</p>\n    <a class=\"cta\" href=\"#join\">Get started</a>\n  </header>\n  <main>\n    <section>\n      <h2>What we do</h2>\n      <p>Two short sentences.</p>\n    </section>\n    <section>\n      <h2>When and where</h2>\n      <p>Time, place and who it is for.</p>\n    </section>\n    <section id=\"join\">\n      <h2>How to join</h2>\n      <p>One clear step, plus a link or QR code.</p>\n    </section>\n  </main>\n  <footer>\n    <p>Made by your name, 2026.</p>\n  </footer>\n</body>\n</html>"
+  }
+}

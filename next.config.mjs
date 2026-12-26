@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // Static export: `npm run build` writes plain HTML, CSS and JS into out/, which any static host can serve.
-  output: 'export',
+
   // Each app screen becomes its own folder with an index.html, so plain static hosts resolve /dashboard and the rest.
   trailingSlash: true,
   // Development only: the cloud preview proxy hostnames, so the dev server's hot reload socket and hydration work there.

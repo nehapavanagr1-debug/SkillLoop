@@ -828,7 +828,7 @@
 <script data-8b-part="motion-gate">
 if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.supports('animation-timeline: view()')) document.documentElement.setAttribute('data-8b-live', '');
 </script>
-<style>#areas,#passed,#prices,a[href="#areas"],a[href="#passed"]{display:none!important}a[href^="tel:"]{pointer-events:none}</style></head>
+<style>#areas,#passed,#prices,a[href="#areas"],a[href="#passed"]{display:none!important}a[href^="tel:"]{pointer-events:none}</style><style>:root{color-scheme:dark;--color-1:#0b0d12;--color-2:#eef1f7;--color-3:#161b26;--color-4:#7a5200;--color-5:#a8361c;--color-6:#9c232a;--color-7:#0f6b45;--color-8:#2449a8;--color-9:#5636b8;--color-10:#352b66;--color-11:#9aa3b5}</style></head>
 <body>
 <a class="skip-link m-btn-3" href="#main"><span class="m-btn__label">Skip to content</span></a>
 <!-- navigation: top bar with wordmark, Book a lesson button and menu button; from 1024 px a left side rail of four colour tiles, the button and the phone number -->
@@ -1570,5 +1570,6 @@ motionKit.scene('footer-cells', () => {
   motionKit.measure(() => cells.forEach(cell => motionKit.set(cell, { '--footer-w': cell.offsetWidth + 'px', '--footer-h': cell.offsetHeight + 'px' })));
 });
 </script>
+<script src="fx.js"></script>
 </body>
 </html>
